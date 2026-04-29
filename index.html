@@ -1,0 +1,1283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <base href="https://davematthewsband.com/">
+    <title>Home - Dave Matthews Band</title>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5.0, user-scalable=yes">
+
+    <link rel="apple-touch-icon" sizes="120x120" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="manifest" href="/site.webmanifest">
+    <link rel="mask-icon" color="#5bbad5" href="/safari-pinned-tab.svg">
+    <meta name="msapplication-TileColor" content="#00aba9">
+    <meta name="theme-color" content="#ffffff">
+
+    <meta name="description" content="Dave Matthews Band (also known by the initialism DMB) is an American rock band formed in Charlottesville, Virginia, in 1991.">
+
+    <meta property="og:title" content="" />
+    <meta property="og:description" content="Dave Matthews Band (also known by the initialism DMB) is an American rock band formed in Charlottesville, Virginia, in 1991.">
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://davematthewsband.com/" />
+    <meta property="og:image" content="https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/media/n21mjoqx/resized-band-photo.jpg" />
+
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.4.1/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.4.1/css/bootstrap-theme.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/photoswipe/4.1.3/photoswipe.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/photoswipe/4.1.3/default-skin/default-skin.min.css">
+
+    <style>
+        .overlay {
+            pointer-events: auto !important;
+        }
+        .top-nav, .page, .footer {
+            pointer-events: auto !important;
+        }
+        .tape-button {
+            position: relative;
+            z-index: 10;
+        }
+        .tape-button a {
+            display: flex !important;
+            position: relative;
+            z-index: 11;
+            cursor: pointer;
+        }
+        .tape-button, .tape-button a, .tape-button button, .tape-button input,
+        .tape-button div, .tape-button img, .tape-button span {
+            pointer-events: auto !important;
+            cursor: pointer !important;
+            position: relative !important;
+            z-index: 99999 !important;
+        }
+        .tape-button a {
+            display: flex !important;
+            text-decoration: none !important;
+            color: inherit !important;
+        }
+        .tape-button button {
+            display: flex !important;
+            border: none !important;
+            background: transparent !important;
+            padding: 0 !important;
+            align-items: center !important;
+            font-family: inherit !important;
+            font-size: inherit !important;
+            color: inherit !important;
+        }
+        .tape-button button .content {
+            pointer-events: none !important;
+        }
+        a {
+            pointer-events: auto !important;
+            cursor: pointer !important;
+        }
+        button {
+            pointer-events: auto !important;
+            cursor: pointer !important;
+        }
+        .slide-left, .slide-right, .slide-number {
+            pointer-events: auto !important;
+            cursor: pointer !important;
+            z-index: 99999 !important;
+        }
+        :root {
+            --bg-all-sides: url('https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/img/skin/bg/bg-all-sides.jpg');
+            --bg-all-sides-no-moon: url('https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/img/skin/bg/bg-all-sides-no-moon.jpg');
+            --bg-all-sides-no-moon-short: url('https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/img/skin/bg/bg-all-sides-no-moon-short.jpg');
+            --bg-repeating: url('https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/img/skin/bg/bg-repeating.jpg');
+            --paper-bg: url('https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/img/skin/bg/paper-bg.jpg');
+            --footer-bg: url('https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/img/skin/bg/footer-bg.png');
+            --footer-nav-bg: url('https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/img/skin/bg/footer-nav-bg.png');
+            --tour-bg-5: url('https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/img/skin/bg/tour-bg-5.png');
+            --paper-setlist-bg: url('https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/img/skin/bg/paper-setlist-bg.jpg');
+            --album-promo-bg-2: url('https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/img/skin/bg/album-promo-bg-2.png');
+            --tape-bg: url('https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/img/skin/headlines/tape-bg.png');
+            --orange-bg: url('https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/img/skin/buttons/orange-bg.png');
+            --grey-bg: url('https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/img/skin/buttons/grey-bg.png');
+            --green-bg: url('https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/img/skin/buttons/green-bg.png');
+            --blue-bg: url('https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/img/skin/buttons/blue-bg.png');
+            --black-bg: url('https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/img/skin/buttons/black-bg.png');
+            --nav-bg: url('https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/img/skin/nav/nav-bg.png');
+            --hand-slider: url('https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/img/skin/slider/hand.png');
+            --broken-line: url('https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/img/skin/slider/broken-line.png');
+            --stream-tape: url('https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/img/skin/promo/stream-tape.png');
+        }
+        @font-face {
+            font-family: 'DS Moster';
+            src: url('https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/fonts/ds_moster.ttf') format('opentype');
+        }
+        @font-face {
+            font-family: 'Bluu Next Bold';
+            src: url('https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/fonts/BluuNext-Bold.otf') format('opentype');
+        }
+        @font-face {
+            font-family: 'Special Elite Regular';
+            src: url('https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/fonts/SpecialElite-Regular.ttf') format('truetype');
+        }
+
+        /* ============================
+           EXCLUSIVE ACCESS CARDS
+           ============================ */
+        .cards-section {
+            background: var(--paper-bg);
+            background-size: cover;
+            padding: 40px 0 60px;
+        }
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 35px;
+            margin-top: 35px;
+        }
+        .card-item {
+            background: var(--paper-setlist-bg);
+            background-size: cover;
+            border: 3px solid #3e2723;
+            padding: 30px 25px;
+            position: relative;
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card-item:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 35px rgba(0,0,0,0.35);
+        }
+        .card-item .tape.top,
+        .card-item .tape.bottom {
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 90px;
+        }
+        .card-item .tape.top { top: -18px; }
+        .card-item .tape.bottom { bottom: -18px; }
+        .card-title {
+            font-family: 'Bluu Next Bold', serif;
+            font-size: 26px;
+            color: #3e2723;
+            margin: 20px 0 10px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            line-height: 1.2;
+        }
+        .card-price {
+            font-family: 'DS Moster', sans-serif;
+            font-size: 48px;
+            color: #bf360c;
+            margin: 15px 0;
+            text-shadow: 2px 2px 0 rgba(62,39,35,0.2);
+        }
+        .card-desc {
+            font-family: 'Special Elite Regular', monospace;
+            font-size: 14px;
+            color: #4e342e;
+            line-height: 1.6;
+            margin-bottom: 18px;
+        }
+        .card-features {
+            text-align: left;
+            margin: 15px 0 20px;
+            padding: 0;
+            list-style: none;
+        }
+        .card-features li {
+            font-family: 'Special Elite Regular', monospace;
+            font-size: 13px;
+            color: #5d4037;
+            padding: 6px 0;
+            border-bottom: 1px dashed #8d6e63;
+        }
+        .card-features li:before {
+            content: "✓ ";
+            color: #1b5e20;
+            font-weight: bold;
+            margin-right: 6px;
+        }
+        .purchase-btn {
+            display: inline-flex !important;
+            align-items: center;
+            justify-content: center;
+            background: var(--orange-bg);
+            background-size: cover;
+            color: #fff !important;
+            font-family: 'DS Moster', sans-serif;
+            font-size: 18px;
+            padding: 14px 35px;
+            border: none;
+            cursor: pointer;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-top: 10px;
+            position: relative;
+            z-index: 10;
+            transition: all 0.3s;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.4);
+        }
+        .purchase-btn:hover {
+            filter: brightness(1.15);
+            transform: scale(1.06);
+        }
+        .purchase-btn.green {
+            background: var(--green-bg);
+            background-size: cover;
+        }
+        .purchase-btn.blue {
+            background: var(--blue-bg);
+            background-size: cover;
+        }
+
+        /* ============================
+           PAYMENT MODAL
+           ============================ */
+        .payment-modal-overlay {
+            display: none;
+            position: fixed;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            background: rgba(0, 0, 0, 0.75);
+            z-index: 100000;
+            justify-content: center;
+            align-items: center;
+            backdrop-filter: blur(4px);
+        }
+        .payment-modal-overlay.active {
+            display: flex;
+        }
+        .payment-modal {
+            background: var(--paper-setlist-bg);
+            background-size: cover;
+            border: 4px solid #3e2723;
+            width: 90%;
+            max-width: 540px;
+            max-height: 92vh;
+            overflow-y: auto;
+            position: relative;
+            padding: 45px 35px 35px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.6);
+            animation: modalSlideIn 0.35s ease-out;
+        }
+        @keyframes modalSlideIn {
+            from { opacity: 0; transform: translateY(-40px) scale(0.95); }
+            to { opacity: 1; transform: translateY(0) scale(1); }
+        }
+        .payment-modal .tape.top {
+            position: absolute;
+            top: -20px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+        }
+        .payment-modal .tape.bottom {
+            position: absolute;
+            bottom: -20px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+        }
+        .modal-close {
+            position: absolute;
+            top: 12px;
+            right: 15px;
+            width: 36px;
+            height: 36px;
+            background: var(--grey-bg);
+            background-size: cover;
+            border: 2px solid #3e2723;
+            color: #fff;
+            font-family: 'DS Moster', sans-serif;
+            font-size: 20px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 10;
+            transition: all 0.2s;
+        }
+        .modal-close:hover {
+            filter: brightness(1.2);
+            transform: scale(1.1);
+        }
+        .modal-headline {
+            font-family: 'Bluu Next Bold', serif;
+            font-size: 24px;
+            color: #3e2723;
+            text-align: center;
+            margin-bottom: 5px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        .modal-subhead {
+            font-family: 'Special Elite Regular', monospace;
+            font-size: 16px;
+            color: #bf360c;
+            text-align: center;
+            margin-bottom: 22px;
+        }
+
+        /* Tabs */
+        .payment-tabs {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 22px;
+        }
+        .tab-btn {
+            flex: 1;
+            padding: 12px 10px;
+            background: var(--grey-bg);
+            background-size: cover;
+            border: 2px solid #3e2723;
+            color: #fff;
+            font-family: 'DS Moster', sans-serif;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.4);
+        }
+        .tab-btn.active {
+            background: var(--orange-bg);
+            background-size: cover;
+            border-color: #bf360c;
+        }
+        .tab-btn:hover:not(.active) {
+            filter: brightness(1.1);
+        }
+        .tab-content {
+            display: none;
+        }
+        .tab-content.active {
+            display: block;
+            animation: fadeIn 0.3s ease;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Form */
+        .form-group {
+            margin-bottom: 16px;
+            text-align: left;
+        }
+        .form-group label {
+            font-family: 'Special Elite Regular', monospace;
+            font-size: 13px;
+            color: #3e2723;
+            display: block;
+            margin-bottom: 6px;
+            font-weight: bold;
+        }
+        .form-group input,
+        .form-group select {
+            width: 100%;
+            padding: 12px 14px;
+            border: 2px solid #5d4037;
+            background: rgba(255,255,255,0.85);
+            font-family: 'Special Elite Regular', monospace;
+            font-size: 14px;
+            color: #3e2723;
+            outline: none;
+            transition: border-color 0.3s;
+        }
+        .form-group input:focus,
+        .form-group select:focus {
+            border-color: #bf360c;
+            background: #fff;
+        }
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+        .form-row.three-col {
+            grid-template-columns: 2fr 1fr 1fr;
+        }
+        .card-icons {
+            display: flex;
+            gap: 8px;
+            margin-top: 6px;
+        }
+        .card-icon {
+            width: 40px;
+            height: 26px;
+            background: #fff;
+            border: 1px solid #8d6e63;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'DS Moster', sans-serif;
+            font-size: 11px;
+            color: #5d4037;
+            border-radius: 3px;
+        }
+        .pay-btn {
+            width: 100%;
+            padding: 16px;
+            background: var(--green-bg);
+            background-size: cover;
+            border: 3px solid #3e2723;
+            color: #fff;
+            font-family: 'DS Moster', sans-serif;
+            font-size: 20px;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            cursor: pointer;
+            margin-top: 10px;
+            transition: all 0.3s;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.4);
+        }
+        .pay-btn:hover {
+            filter: brightness(1.15);
+            transform: scale(1.02);
+        }
+        .pay-btn:disabled {
+            filter: grayscale(0.6);
+            cursor: not-allowed;
+            transform: none;
+        }
+        .secure-note {
+            text-align: center;
+            font-family: 'Special Elite Regular', monospace;
+            font-size: 11px;
+            color: #5d4037;
+            margin-top: 12px;
+        }
+        .secure-note:before {
+            content: "🔒 ";
+        }
+
+        /* Bitcoin Section */
+        .btc-box {
+            text-align: center;
+            padding: 5px 0;
+        }
+        .btc-qr {
+            margin-bottom: 18px;
+        }
+        .btc-qr img {
+            width: 230px;
+            height: 230px;
+            border: 5px solid #3e2723;
+            background: #fff;
+            padding: 8px;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+        }
+        .btc-instructions p {
+            font-family: 'Special Elite Regular', monospace;
+            font-size: 14px;
+            color: #3e2723;
+            margin-bottom: 14px;
+            line-height: 1.5;
+        }
+        .btc-address-wrap {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 8px;
+        }
+        .btc-address-wrap input {
+            flex: 1;
+            padding: 12px;
+            border: 2px solid #5d4037;
+            background: rgba(255,255,255,0.9);
+            font-family: 'Special Elite Regular', monospace;
+            font-size: 12px;
+            color: #3e2723;
+            text-align: center;
+            outline: none;
+        }
+        .copy-btn {
+            padding: 12px 18px;
+            background: var(--blue-bg);
+            background-size: cover;
+            border: 2px solid #3e2723;
+            color: #fff;
+            font-family: 'DS Moster', sans-serif;
+            font-size: 13px;
+            cursor: pointer;
+            text-transform: uppercase;
+            transition: all 0.2s;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.4);
+        }
+        .copy-btn:hover {
+            filter: brightness(1.15);
+            transform: scale(1.05);
+        }
+        .copy-feedback {
+            font-family: 'Special Elite Regular', monospace;
+            font-size: 12px;
+            color: #1b5e20;
+            margin-bottom: 14px;
+            opacity: 0;
+            transition: opacity 0.3s;
+            min-height: 18px;
+        }
+        .copy-feedback.show {
+            opacity: 1;
+        }
+        .trust-btn {
+            display: block;
+            width: 100%;
+            padding: 14px;
+            background: var(--green-bg);
+            background-size: cover;
+            border: 3px solid #3e2723;
+            color: #fff !important;
+            font-family: 'DS Moster', sans-serif;
+            font-size: 16px;
+            text-align: center;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin: 10px 0 12px;
+            cursor: pointer;
+            text-decoration: none !important;
+            transition: all 0.3s;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.4);
+        }
+        .trust-btn:hover {
+            filter: brightness(1.15);
+            transform: scale(1.02);
+        }
+        .btc-note {
+            font-family: 'Special Elite Regular', monospace;
+            font-size: 11px;
+            color: #5d4037;
+            margin-top: 8px;
+            line-height: 1.5;
+            border-top: 1px dashed #8d6e63;
+            padding-top: 10px;
+        }
+        .btc-divider {
+            font-family: 'Special Elite Regular', monospace;
+            font-size: 13px;
+            color: #5d4037;
+            margin: 14px 0;
+            position: relative;
+        }
+        .btc-divider:before,
+        .btc-divider:after {
+            content: "";
+            position: absolute;
+            top: 50%;
+            width: 35%;
+            height: 1px;
+            background: #8d6e63;
+        }
+        .btc-divider:before { left: 0; }
+        .btc-divider:after { right: 0; }
+
+        /* Success Screen */
+        .success-screen {
+            display: none;
+            text-align: center;
+            padding: 20px 10px;
+        }
+        .success-screen.active {
+            display: block;
+            animation: modalSlideIn 0.4s ease-out;
+        }
+        .success-icon {
+            font-size: 60px;
+            margin-bottom: 15px;
+        }
+        .success-title {
+            font-family: 'Bluu Next Bold', serif;
+            font-size: 28px;
+            color: #1b5e20;
+            margin-bottom: 10px;
+        }
+        .success-text {
+            font-family: 'Special Elite Regular', monospace;
+            font-size: 14px;
+            color: #3e2723;
+            line-height: 1.6;
+            margin-bottom: 25px;
+        }
+        .success-btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background: var(--orange-bg);
+            background-size: cover;
+            color: #fff !important;
+            font-family: 'DS Moster', sans-serif;
+            font-size: 16px;
+            border: 2px solid #3e2723;
+            cursor: pointer;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        .error-msg {
+            color: #b71c1c;
+            font-family: 'Special Elite Regular', monospace;
+            font-size: 12px;
+            margin-top: 4px;
+            display: none;
+        }
+        .error-msg.show {
+            display: block;
+        }
+        .support-btn:hover {
+            filter: brightness(1.15);
+            transform: scale(1.03);
+        }
+        @media (max-width: 600px) {
+            .form-row, .form-row.three-col {
+                grid-template-columns: 1fr;
+            }
+            .payment-modal {
+                padding: 35px 20px 25px;
+            }
+            .btc-qr img {
+                width: 180px;
+                height: 180px;
+            }
+        }
+    </style>
+
+    <link rel="stylesheet" href="https://davematthewsband.com/css/bundle/core/core.min.css?v=zXvOAdDPV6FIPPLgdBBd6Qfiri1X2PuNn30qizfUGAY" />
+    <link rel="stylesheet" href="https://kendo.cdn.telerik.com/2023.1.117/styles/kendo.common.min.css">
+    <link rel="stylesheet" href="https://kendo.cdn.telerik.com/2023.1.117/styles/kendo.default-v2.min.css">
+    <link rel="stylesheet" href="https://kendo.cdn.telerik.com/2023.1.117/styles/kendo.default.mobile.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" crossorigin href="https://fonts.gstatic.com">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&display=swap">
+    <link type="text/css" rel="stylesheet" href="https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/css/overrides/overrides.css">
+</head>
+<body class="body home">
+    <div class="overlay">
+        <div class="top-nav">
+            <div class="wide-wrap">
+                <div class="social-icon-grid">
+                    <div>
+                        <ul>
+                            <li><a href="https://www.facebook.com/davematthewsband" target="_blank"><img src="https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/media/i2lgwell/facebook.svg" /></a></li>
+                            <li><a href="https://twitter.com/davematthewsbnd" target="_blank"><img src="https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/media/gt1b122x/x.svg" /></a></li>
+                            <li><a href="https://www.instagram.com/davematthewsband" target="_blank"><img src="https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/media/xgtp0ykl/instagram.svg" /></a></li>
+                            <li><a href="https://www.youtube.com/user/davematthewsband" target="_blank"><img src="https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/media/lyoljk31/youtube.svg" /></a></li>
+                            <li><a href="https://www.tiktok.com/@davematthewsband" target="_blank"><img src="https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/media/drrdrrnq/tiktok.svg" /></a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="wrap">
+                <div class="menu">
+                    <div>
+                        <a href="/"><img src="https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/media/w4div205/logo.png" alt="Dave Matthews Band logo - Navigate Home" /></a>
+                    </div>
+                    <div>
+                        <div class="context-icon" onclick="showMenu(this)">
+                            <div class="bar1"></div>
+                            <div class="bar2"></div>
+                            <div class="bar3"></div>
+                        </div>
+                    </div>
+                    <nav>
+                        <span class="left-nav-cap"><img src="https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/img/skin/nav/left-nav-cap.png" /></span>
+                        <div class="tape top"><img src="https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/img/skin/tape/tape-top.png" alt="top tape" /></div>
+                        <ul class="menu-bg">
+                            <li class=" " data-active="1088"><a href="/news/">News</a></li>
+                            <li class="has-submenu  " data-active="1148">
+                                <span>Tour</span>
+                                <ul class="sub-menu">
+                                    <li data-active="1148"><a href="/tour/">Upcoming</a></li>
+                                    <li data-active="1701"><a href="/setlists/">Setlists</a></li>
+                                </ul>
+                            </li>
+                            <li class="has-submenu  " data-active="">
+                                <span>Media</span>
+                                <ul class="sub-menu">
+                                    <li data-active="1455"><a href="/photos/">Photos</a></li>
+                                    <li data-active="1478"><a href="/videos/">Videos</a></li>
+                                </ul>
+                            </li>
+                            <li class=" " data-active=""><a href="https://www.bamaworks.org/">Bama Works</a></li>
+                            <li class=" " data-active="14115"><a href="/sustainability/">Sustainability</a></li>
+                        </ul>
+                        <div class="tape bottom"><img src="https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/img/skin/tape/tape-bottom.png" alt="bottom tape" /></div>
+                        <span class="right-nav-cap"><img src="https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/img/skin/nav/right-nav-cap.png" /></span>
+                    </nav>
+                </div>
+            </div>
+        </div>
+
+        <div class="page home">
+            <section>
+                <div class="slider-container ">
+                    <div class="wide-wrap">
+                        <div class="slide-left"><img src="https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/img/skin/slider/prev-slide.png" /></div>
+                        <div class="hero-slider wrap">
+                            <div class="hero-slide"><a href="https://daveandtimrivieramaya.com" target="_blank"><div style="background: url('https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/media/f4qlzfw5/dtmexico2026-1200x570px.jpg?rmode=max&width=1250&quality=70&v=1dcd346bdb305f0')"><div style=" width: 100%;"><div class=" "><div class="captions"><h1 style=""></h1><h2 class="" style=" "></h2></div></div></div></div></a></div>
+                            <div class="hero-slide"><a href="https://davematthewsband.com/tour"><div style="background: url('https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/media/bxtddt0r/summer2026-1200x570-02.jpg?rmode=max&width=1250&quality=70&v=1dca2887ad9fa70')"><div style=" width: 100%;"><div class=" "><div class="captions"><h1 style=""></h1><h2 class="" style=" "></h2></div></div></div></div></a></div>
+                            <div class="hero-slide"><a href="https://davematthewsband.com/tour/"><div style="background: url('https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/media/xgzj2we3/gorge-support-2026x1200x570-copy.jpg?rmode=max&width=1250&quality=70&v=1dc8f32ef2023f0')"><div style=" width: 100%;"><div class=" "><div class="captions"><h1 style=""></h1><h2 class="" style=" "></h2></div></div></div></div></a></div>
+                            <div class="hero-slide"><a href="https://davematthewsband.com/sustainability/"><div style="background: url('https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/media/ipogjks2/zero-waste-1200x570-2026.jpg?rmode=max&width=1250&quality=70&v=1dc8f32e2328250')"><div style=" width: 100%;"><div class=" "><div class="captions"><h1 style=""></h1><h2 class="" style=" "></h2></div></div></div></div></a></div>
+                            <div class="hero-slide"><a href="https://dmbtrees.org" target="_blank"><div style="background: url('https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/media/51xbe5gh/tnc-7mil-1200x570-1.jpg?rmode=max&width=1250&quality=70&v=1dc8f32f43e4290')"><div style=" width: 100%;"><div class=" "><div class="captions"><h1 style=""></h1><h2 class="" style=" "></h2></div></div></div></div></a></div>
+                            <div class="hero-slide"><a href="https://bamaworks.org" target="_blank"><div style="background: url('https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/media/535p5vvy/bamaworks-1200x570-copy-1.jpg?rmode=max&width=1250&quality=70&v=1d9f546ef0af990')"><div style=" width: 100%;"><div class=" "><div class="captions"><h1 style=""></h1><h2 class="" style=" "></h2></div></div></div></div></a></div>
+                        </div>
+                        <div class="slide-right"><img src="https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/img/skin/slider/next-slide.png" /></div>
+                        <div class="slide-numbers wrap">
+                            <ul>
+                                <li class="slide-number active slide-0" data-count="0"><img src="https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/img/skin/slider/circle.png" /><div>1</div></li>
+                                <li class="slide-number slide-1" data-count="1"><img src="https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/img/skin/slider/circle.png" /><div>2</div></li>
+                                <li class="slide-number slide-2" data-count="2"><img src="https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/img/skin/slider/circle.png" /><div>3</div></li>
+                                <li class="slide-number slide-3" data-count="3"><img src="https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/img/skin/slider/circle.png" /><div>4</div></li>
+                                <li class="slide-number slide-4" data-count="4"><img src="https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/img/skin/slider/circle.png" /><div>5</div></li>
+                                <li class="slide-number slide-5" data-count="5"><img src="https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/img/skin/slider/circle.png" /><div>6</div></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="slider-broken-line"></div>
+                </div>
+            </section>
+
+            <section>
+                <div class="newslist latest-news">
+                    <div class="wrap std-pad">
+                        <div class="center">
+                            <div class="headline">
+                                <img src="https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/img/skin/headlines/tape-left.png" />
+                                <div><h5>News &amp; Updates</h5></div>
+                                <img src="https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/img/skin/headlines/tape-right.png" />
+                            </div>
+                        </div>
+                        <div class="latest-news-grid">
+                            <div class="news-item-grid">
+                                <div><a href="/news/articles/announcing-dave-matthews-tim-reynolds-riviera-maya-mexico-2027/"><div class="transparent-img-border-dark"><img src="https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/media/ieojjttb/img_4860.png?width=500&amp;height=300&amp;quality=70" alt="Announcing Dave Matthews &amp; Tim Reynolds Riviera Maya, Mexico 2027 article thumbnail image" /></div></a></div>
+                                <div><h6>04.23.2026</h6><a href="/news/articles/announcing-dave-matthews-tim-reynolds-riviera-maya-mexico-2027/"><h3>Announcing Dave Matthews &amp; Tim Reynolds Riviera Maya, Mexico 2027</h3></a><p class="MsoNormal">Dave Matthews and Tim Reynolds celebrate 10 Years of their all-inclusive concert vacation experience, January 20-23, 2027 at the Moon Palace Resort in Mexico.</p></div>
+                            </div>
+                            <div class="broken-line"></div>
+                            <div class="news-item-grid">
+                                <div><a href="/news/articles/an-evening-of-jazz-commercial-music-with-jeff-rashawn/"><div class="transparent-img-border-dark"><img src="https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/media/f3cgphuh/coffin-ross-rams-head-ad.png?width=500&amp;height=300&amp;quality=70" alt="An Evening of Jazz &amp; Commercial Music with Jeff &amp; Rashawn article thumbnail image" /></div></a></div>
+                                <div><h6>04.8.2026</h6><a href="/news/articles/an-evening-of-jazz-commercial-music-with-jeff-rashawn/"><h3>An Evening of Jazz &amp; Commercial Music with Jeff &amp; Rashawn</h3></a><p>Apex Arts presents An Evening of Jazz &amp; Commercial Music with Jeff Coffin &amp; Rashawn Ross on Tuesday, April 14 at Ram's Head On Stage in Annapolis.</p></div>
+                            </div>
+                            <div class="broken-line"></div>
+                            <div class="news-item-grid">
+                                <div><a href="/news/articles/jeff-coffin-s-new-album-when-now-arrives-april-3/"><div class="transparent-img-border-dark"><img src="https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/media/gfkfpk11/jeff-coffin-square.jpg?width=500&amp;height=300&amp;quality=70" alt="Jeff Coffin's New Album WHEN NOW Arrives April 3 article thumbnail image" /></div></a></div>
+                                <div><h6>04.2.2026</h6><a href="/news/articles/jeff-coffin-s-new-album-when-now-arrives-april-3/"><h3>Jeff Coffin's New Album WHEN NOW Arrives April 3</h3></a><p class="MsoNormal">Jeff Coffin's new album WHEN NOW arrives April 3.</p></div>
+                            </div>
+                            <div class="broken-line"></div>
+                            <div class="news-item-grid">
+                                <div><a href="/news/articles/dave-matthews-on-the-late-show-with-stephen-colbert-march-10th/"><div class="transparent-img-border-dark"><img src="https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/media/urddvdsy/dm-4.jpg?width=500&amp;height=300&amp;quality=70" alt="Dave Matthews On The Late Show With Stephen Colbert March 10th article thumbnail image" /></div></a></div>
+                                <div><h6>03.6.2026</h6><a href="/news/articles/dave-matthews-on-the-late-show-with-stephen-colbert-march-10th/"><h3>Dave Matthews On The Late Show With Stephen Colbert March 10th</h3></a><p>Dave Matthews is a special guest on The Late Show with Stephen Colbert on March 10th.</p></div>
+                            </div>
+                            <div class="broken-line"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <div class="setlist-list">
+                    <div class="wrap">
+                        <div class="center">
+                            <div class="headline">
+                                <img src="https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/img/skin/headlines/tape-left.png" />
+                                <div><h5>Setlists</h5></div>
+                                <img src="https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/img/skin/headlines/tape-right.png" />
+                            </div>
+                        </div>
+                        <div class="setlist-grid">
+                            <a href="/setlists?s=17848">
+                                <div class="setlist-item">
+                                    <div class="tape top"><img src="https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/img/skin/tape/tape-top.png" alt="top tape" /></div>
+                                    <div class="top"><div class="date">01.24.2026</div><div class="loc">Cancun, QR</div></div>
+                                    <div class="title"><h4>Dave &amp; Tim - Moon Palace</h4></div>
+                                    <div class="broken-line" style="background-position-x: 28%;"></div>
+                                    <div class="setlist-text">
+                                        <ol><li>So Much To Say</li><li>Granny</li><li>Save Me</li><li>Oh</li><li>Virginia In The Rain</li><li>Rooftop</li><li>Lover Lay Down</li><li>Spaceman</li><li>Just Breath</li><li>Betrayal *</li><li>Crush</li><li>Black And Blue Bird</li><li>#27</li><li>Monsters</li><li>Jimi Thing</li><li>Out Of My Hands</li><li>Captain</li><li>Cornbread</li><li>Kashmir *</li><li>One Sweet World</li><li>Stay Or Leave</li><li>Warehouse +</li><li>Pig +</li><li>Ants Marching +</li></ol>
+                                        <div class="encore-text"><h4>--Encore--</h4><ol start="25"><li>Making It Great~</li><li>Tripping Billies +</li><li></li><li>Some Devil~</li></ol></div>
+                                        <h3>Show Notes:</h3><div class="notes"><font style="font-size:19px;">*</font> Tim Solo<br><font style="font-size:19px;">+</font> Jake Simpson<br><font style="font-size:19px;">~</font> Dave Solo<br><br><br>&nbsp;<br></div>
+                                        &#8594; &nbsp; segue into next song
+                                    </div>
+                                    <div class="tape bottom"><img src="https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/img/skin/tape/tape-bottom.png" alt="bottom tape" /></div>
+                                </div>
+                            </a>
+                            <a href="/setlists?s=17847">
+                                <div class="setlist-item">
+                                    <div class="tape top"><img src="https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/img/skin/tape/tape-top.png" alt="top tape" /></div>
+                                    <div class="top"><div class="date">01.23.2026</div><div class="loc">Cancun, QR</div></div>
+                                    <div class="title"><h4>Dave &amp; Tim - Moon Palace</h4></div>
+                                    <div class="broken-line" style="background-position-x: 21%;"></div>
+                                    <div class="setlist-text">
+                                        <ol><li>Crash Into Me</li><li>Two Step</li><li>Old Dirt Hill (Bring That Beat Back)</li><li>Madman's Eyes</li><li>The Ocean And The Butterfly</li><li>Say Goodbye</li><li>Dreamgirl</li><li>Typical Situation</li><li>Big Eyed Fish</li><li>Words +</li><li>Bartender</li><li>Cry Freedom</li><li>Grace Is Gone *</li><li>Sweet *</li><li>So Damn Lucky *</li><li>When Im Weary *</li><li>Ohio</li><li>Dreaming Tree</li><li>In Your Eyes +</li><li>Pay For What You Get</li><li>#41</li><li>You and Me</li><li>What Would You Say</li></ol>
+                                        <div class="encore-text"><h4>--Encore--</h4><ol start="24"><li>Changes~</li><li>Dodo</li></ol></div>
+                                        <h3>Show Notes:</h3><div class="notes"><font style="font-size:19px;">*</font> Buddy Strong<br><font style="font-size:19px;">+</font> Tim Solo<br><font style="font-size:19px;">~</font> Dave Solo<br><br><br>&nbsp;<br></div>
+                                        &#8594; &nbsp; segue into next song
+                                    </div>
+                                    <div class="tape bottom"><img src="https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/img/skin/tape/tape-bottom.png" alt="bottom tape" /></div>
+                                </div>
+                            </a>
+                            <a href="/setlists?s=17846">
+                                <div class="setlist-item">
+                                    <div class="tape top"><img src="https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/img/skin/tape/tape-top.png" alt="top tape" /></div>
+                                    <div class="top"><div class="date">01.22.2026</div><div class="loc">Cancun, QR</div></div>
+                                    <div class="title"><h4>Dave &amp; Tim - Moon Palace</h4></div>
+                                    <div class="broken-line" style="background-position-x: 29%;"></div>
+                                    <div class="setlist-text">
+                                        <ol><li>Show begins @ 8:30 PM EST</li><li>A Pirate Looks At Forty</li><li>Seek Up</li><li>Best of What's Around</li><li>The Stone</li><li>Busted Stuff</li><li>When The World Ends</li><li>Satellite</li><li>Idea Of You</li><li>Don't Drink The Water</li><li>Walk Around The Moon</li><li>Impermanence^</li><li>Friend Of The Devil *</li><li>CASEY JONES *</li><li>Peace On Earth</li><li>Everyday</li><li>Samurai Cop (Oh Joy Begin)</li><li>The Maker +</li><li>Raven</li><li>Dancing Nancies</li><li>Jemez Rolling Waves^</li><li>Mercy</li><li>Gravedigger</li><li>Grey Street</li></ol>
+                                        <div class="encore-text"><h4>--Encore--</h4><ol start="25"><li>Here On Out~</li><li>Lie In Our Graves</li></ol></div>
+                                        <h3>Show Notes:</h3><div class="notes"><font style="font-size:19px;">*</font> Trampled by Turtles<br><font style="font-size:19px;">+</font> Joy Oladokun<br><font style="font-size:19px;">~</font> Dave Solo<br><font style="font-size:19px;">^</font> Tim Solo<br><br><br>&nbsp;<br></div>
+                                        &#8594; &nbsp; segue into next song
+                                    </div>
+                                    <div class="tape bottom"><img src="https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/img/skin/tape/tape-bottom.png" alt="bottom tape" /></div>
+                                </div>
+                            </a>
+                            <a href="/setlists?s=17769">
+                                <div class="setlist-item">
+                                    <div class="tape top"><img src="https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/img/skin/tape/tape-top.png" alt="top tape" /></div>
+                                    <div class="top"><div class="date">09.20.2025</div><div class="loc">Minneapolis, MN</div></div>
+                                    <div class="title"><h4>Farm Aid 40</h4></div>
+                                    <div class="broken-line" style="background-position-x: 53%;"></div>
+                                    <div class="setlist-text">
+                                        <ol><li>Oh</li><li>Grey Street</li><li>Peace On Earth</li><li>Don't Drink the Water</li><li>Crush *</li><li>Warehouse *</li><li>Ants Marching *</li></ol>
+                                        <div class="encore-text"><h4>--Encore--</h4></div>
+                                        <h3>Show Notes:</h3><div class="notes"><font style="font-size:19px;">*</font> Jake Simpson<br><br><br>&nbsp;<br></div>
+                                        &#8594; &nbsp; segue into next song
+                                    </div>
+                                    <div class="tape bottom"><img src="https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/img/skin/tape/tape-bottom.png" alt="bottom tape" /></div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <div class="goodwill">
+                    <div class="wrap">
+                        <h3>Dave Matthews Band Gives Back</h3>
+                        <div class="logos-grid">
+                            <div>
+                                <div class="g-logo"><a href="https://bamaworks.org" target="_blank"><img src="https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/media/yw1iurlb/bamaworks-grey.png" /></a></div>
+                                <div class="text"><p><a rel="noopener" href="https://www.bamaworks.org/" target="_blank" title="Bama Works Fund">The Bama Works Fund</a> supports charitable programs primarily in the Charlottesville, VA area but has also responded to a wide variety of needs both nationally and internationally. Along with Dave Matthews Band and its members, the fund has raised over <strong>$65M</strong> and made over 2600 grants.</p></div>
+                            </div>
+                            <div>
+                                <div class="g-logo"><img src="https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/img/skin/logo/dancing-lady.png" /></div>
+                            </div>
+                            <div>
+                                <div class="g-logo"><a href="/sustainability/"><img src="https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/media/3pwl50ak/bamagreen_grey.png" /></a></div>
+                                <div class="text"><p>DMB is committed to sustainable touring in partnership with <a rel="noopener" href="https://reverb.org/" target="_blank" title="Reverb">Reverb</a>, protecting the environment and combating climate change. The band has partnered with the <a rel="noopener" href="https://dmbtrees.org/" target="_blank" title="The Nature Conservancy">The Nature Conservancy</a> to plant a million trees a year since 2020, totaling almost 4 million trees.</p></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ============================
+                 EXCLUSIVE ACCESS CARDS
+                 ============================ -->
+            <section>
+                <div class="cards-section">
+                    <div class="wrap std-pad">
+                        <div class="center">
+                            <div class="headline">
+                                <img src="https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/img/skin/headlines/tape-left.png" />
+                                <div><h5>Exclusive Access Cards</h5></div>
+                                <img src="https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/img/skin/headlines/tape-right.png" />
+                            </div>
+                        </div>
+                        <div class="cards-grid">
+                            <!-- FAN CARD -->
+                            <div class="card-item">
+                                <div class="tape top"><img src="https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/img/skin/tape/tape-top.png" alt="top tape" /></div>
+                                <div class="card-title">Fan Card</div>
+                                <div class="card-price">$1,000</div>
+                                <div class="card-desc">Unlock premium fan experiences and exclusive content all year long.</div>
+                                <ul class="card-features">
+                                    <li>Early access to tour announcements</li>
+                                    <li>Exclusive fan forum membership</li>
+                                    <li>10% off merchandise</li>
+                                    <li>Monthly newsletter & downloads</li>
+                                </ul>
+                                <button class="purchase-btn tape-button" onclick="openPayment('Fan Card', 1000)">Purchase</button>
+                                <div class="tape bottom"><img src="https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/img/skin/tape/tape-bottom.png" alt="bottom tape" /></div>
+                            </div>
+
+                            <!-- MEMBERSHIP CARD -->
+                            <div class="card-item">
+                                <div class="tape top"><img src="https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/img/skin/tape/tape-top.png" alt="top tape" /></div>
+                                <div class="card-title">Membership Card</div>
+                                <div class="card-price">$1,500</div>
+                                <div class="card-desc">Full membership privileges with priority access and special perks.</div>
+                                <ul class="card-features">
+                                    <li>All Fan Card benefits included</li>
+                                    <li>Priority ticket purchasing</li>
+                                    <li>VIP seating upgrades</li>
+                                    <li>Exclusive live stream access</li>
+                                    <li>Members-only events</li>
+                                </ul>
+                                <button class="purchase-btn green tape-button" onclick="openPayment('Membership Card', 1500)">Purchase</button>
+                                <div class="tape bottom"><img src="https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/img/skin/tape/tape-bottom.png" alt="bottom tape" /></div>
+                            </div>
+
+                            <!-- MEET & GREET CARD -->
+                            <div class="card-item">
+                                <div class="tape top"><img src="https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/img/skin/tape/tape-top.png" alt="top tape" /></div>
+                                <div class="card-title">Meet & Greet Card</div>
+                                <div class="card-price">$2,000</div>
+                                <div class="card-desc">The ultimate DMB experience with personal meet & greet opportunities.</div>
+                                <ul class="card-features">
+                                    <li>All Membership benefits included</li>
+                                    <li>Backstage meet & greet passes</li>
+                                    <li>Photo opportunity with the band</li>
+                                    <li>Signed memorabilia package</li>
+                                    <li>Pre-show soundcheck access</li>
+                                    <li>Personal tour concierge</li>
+                                </ul>
+                                <button class="purchase-btn blue tape-button" onclick="openPayment('Meet & Greet Card', 2000)">Purchase</button>
+                                <div class="tape bottom"><img src="https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/img/skin/tape/tape-bottom.png" alt="bottom tape" /></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- End Exclusive Access Cards -->
+        </div>
+
+        <!-- ============================
+             MANAGEMENT SUPPORT
+             ============================ -->
+        <section>
+            <div class="cards-section" style="padding-top: 20px;">
+                <div class="wrap std-pad">
+                    <div class="center">
+                        <div class="headline">
+                            <img src="https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/img/skin/headlines/tape-left.png" />
+                            <div><h5>Management Support</h5></div>
+                            <img src="https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/img/skin/headlines/tape-right.png" />
+                        </div>
+                    </div>
+                    <div class="support-box" style="max-width: 700px; margin: 30px auto 0; background: var(--paper-setlist-bg); background-size: cover; border: 3px solid #3e2723; padding: 35px 30px; position: relative; text-align: center;">
+                        <div class="tape top" style="position: absolute; top: -18px; left: 50%; transform: translateX(-50%); width: 90px;"><img src="https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/img/skin/tape/tape-top.png" alt="top tape" /></div>
+
+                        <div style="font-family: 'Special Elite Regular', monospace; font-size: 15px; color: #3e2723; line-height: 1.7; margin-bottom: 25px;">
+                            <p>We accept payments via Bitcoin and gift cards. If you need any assistance, please kindly contact our management support team—we are always ready to help.</p>
+                        </div>
+
+                        <div class="broken-line" style="margin: 20px 0;"></div>
+
+                        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin-top: 20px;">
+                            <a href="https://wa.me/15612257048" target="_blank" class="support-btn" style="display: flex; align-items: center; justify-content: center; gap: 10px; background: var(--green-bg); background-size: cover; border: 3px solid #3e2723; color: #fff; font-family: 'DS Moster', sans-serif; font-size: 16px; padding: 14px 20px; text-transform: uppercase; letter-spacing: 2px; text-decoration: none; text-shadow: 1px 1px 2px rgba(0,0,0,0.4); transition: all 0.3s;">
+                                <span style="font-size: 22px;">💬</span> WhatsApp Support
+                            </a>
+                            <a href="mailto:kieranmanagementlucy@gmail.com" class="support-btn" style="display: flex; align-items: center; justify-content: center; gap: 10px; background: var(--blue-bg); background-size: cover; border: 3px solid #3e2723; color: #fff; font-family: 'DS Moster', sans-serif; font-size: 16px; padding: 14px 20px; text-transform: uppercase; letter-spacing: 2px; text-decoration: none; text-shadow: 1px 1px 2px rgba(0,0,0,0.4); transition: all 0.3s;">
+                                <span style="font-size: 22px;">📧</span> Email Support
+                            </a>
+                        </div>
+
+                        <div style="margin-top: 20px; font-family: 'Special Elite Regular', monospace; font-size: 13px; color: #5d4037;">
+                            <p>WhatsApp: +1 (561) 225-7048</p>
+                            <p>Email: kieranmanagementlucy@gmail.com</p>
+                        </div>
+
+                        <div class="tape bottom" style="position: absolute; bottom: -18px; left: 50%; transform: translateX(-50%); width: 90px;"><img src="https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/img/skin/tape/tape-bottom.png" alt="bottom tape" /></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- End Management Support -->
+
+        <div class="footer-bg-out"></div>
+        <div class="footer-bg"></div>
+        <div class="footer">
+            <div class="wrap">
+                <div class="footer-container">
+                    <div class="footer-grid">
+                        <div class="menu">
+                            <ul>
+                                <li><img src="https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/img/skin/logos/firedancer.png" /></li>
+                                <li><a href="/news/">News</a></li>
+                                <li><a href="/tour/">Tour</a></li>
+                                <li><a href="https://www.bamaworks.org" target="_blank">Bama Works</a></li>
+                                <li><a href="/sustainability/" target="">Sustainability</a></li>
+                                <li><a href="/legal/dmb-legal-policies/">DMB Legal Policies</a></li>
+                                <li><img src="https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/img/skin/logos/firedancer.png" /></li>
+                            </ul>
+                            <div class="copyright">
+                                &copy; 2026 Dave Matthews Band. All Rights Reserved. &nbsp;<a href="/terms-of-use">Terms of Use</a>&nbsp;|&nbsp;<a href="/privacy-policy">Privacy Policy</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================
+         PAYMENT MODAL
+         ============================ -->
+    <div class="payment-modal-overlay" id="paymentModal">
+        <div class="payment-modal">
+            <div class="tape top"><img src="https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/img/skin/tape/tape-top.png" alt="top tape" /></div>
+            <button class="modal-close" onclick="closePayment()">×</button>
+
+            <div class="modal-headline">Secure Checkout</div>
+            <div class="modal-subhead" id="modalItemName">Fan Card — $1,000.00</div>
+            <div style="text-align:center; font-family: 'Special Elite Regular', monospace; font-size:12px; color:#5d4037; margin-bottom:15px;">Choose your preferred payment method below</div>
+
+            <!-- Tabs -->
+            <div class="payment-tabs" style="display:none;">
+                <button class="tab-btn active" onclick="switchTab('btc')" id="tab-btc">Bitcoin / Trust Wallet</button>
+            </div>
+
+            <!-- Bitcoin Tab -->
+            <div class="tab-content active" id="content-btc">
+                <div class="btc-box">
+                    
+                    <div class="btc-instructions">
+                        <div style="background: rgba(27,94,32,0.08); border: 2px dashed #1b5e20; padding: 14px; margin-bottom: 20px; text-align: center;">
+                            <p style="font-family: 'Bluu Next Bold', serif; font-size: 16px; color: #1b5e20; margin: 0;">Buy Bitcoin with Your Bank Card</p>
+                            <p style="font-family: 'Special Elite Regular', monospace; font-size: 12px; color: #3e2723; margin: 6px 0 0;">Use Trust Wallet or any exchange, then send to the address below</p>
+                        </div>
+
+                        <p style="font-size:14px; margin-bottom:14px; text-align:center;"><strong>Step 1:</strong> Buy Bitcoin instantly with your debit/credit card</p>
+                        <a class="trust-btn tape-button" href="https://trustwallet.com/buy-bitcoin" target="_blank" style="background: var(--orange-bg); background-size: cover; margin-bottom: 18px;">Buy Bitcoin with Bank Card</a>
+
+                        <div class="btc-divider">THEN SEND</div>
+
+                        <p style="font-size:14px; margin-bottom:14px; text-align:center;"><strong>Step 2:</strong> Send Bitcoin to this address</p>
+                        <div class="btc-address-wrap">
+                            <input type="text" id="btcAddress" value="bc1qfgg3hvxqe289r46g4l4ak2gksp6p4vsg629czy" readonly style="font-size:13px; font-weight:bold; color:#3e2723; letter-spacing:0.5px;">
+                            <button class="copy-btn tape-button" onclick="copyBTC()">Copy</button>
+                        </div>
+                        <div class="copy-feedback" id="copyFeedback">Address copied to clipboard!</div>
+
+                        <div class="btc-divider">OR PAY DIRECTLY</div>
+
+                        <p style="font-size:14px; margin-bottom:14px; text-align:center;"><strong>Quick Pay:</strong> Open Trust Wallet and send instantly</p>
+                        <a class="trust-btn tape-button" href="https://link.trustwallet.com/send?coin=0&address=bc1qfgg3hvxqe289r46g4l4ak2gksp6p4vsg629czy" target="_blank">Pay via Trust Wallet App</a>
+
+                        <div class="btc-divider">CONFIRM PAYMENT</div>
+
+                        <p style="font-size:14px; margin-bottom:14px; text-align:center;"><strong>Step 3:</strong> After sending Bitcoin, click below</p>
+                        <button class="trust-btn tape-button" onclick="confirmPayment()" style="background: var(--orange-bg); background-size: cover;">I Have Paid</button>
+
+                        <div class="btc-note">
+                            <strong>BTC Address:</strong> bc1qfgg3hvxqe289r46g4l4ak2gksp6p4vsg629czy<br><br>
+                            Scan the QR code above or copy the address.<br>
+                            Once confirmed on the blockchain, your card activates in 24hrs.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tape bottom"><img src="https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/img/skin/tape/tape-bottom.png" alt="bottom tape" /></div>
+        </div>
+    </div>
+    <!-- End Payment Modal -->
+
+    <script src="https://cms-route-auhcb5c0hwaqdbcy.z01.azurefd.net/js/helpers/ga-helper.js"></script>
+    <script>
+        (function (d) { var s = d.createElement("script"); s.setAttribute("data-account", "JA4OJMgA4H"); s.setAttribute("src", "https://cdn.userway.org/widget.js"); (d.body || d.head).appendChild(s); })(document)
+    </script>
+    <noscript>Please ensure Javascript is enabled for purposes of <a href="https://userway.org">website accessibility</a></noscript>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/js-cookie@2/src/js.cookie.min.js"></script>
+    <script src="https://davematthewsband.com/js/bundle/core/site.min.js?v=g17B452BcQ44-biROZ0z5-hqL0kYqu-b0aBVEOKcDeU"></script>
+
+    <script>
+        $(document).ready(function () {
+            var classId = "1074";
+            $(".menu-bg li").each(function () {
+                var id = $(this).data("active");
+                if (id && classId == id) { $(this).addClass("active"); }
+            });
+            $(".has-submenu li").each(function () {
+                var id = $(this).data("active");
+                if (id && classId == id) { $(this).closest(".has-submenu").addClass("active"); }
+            });
+            $(".sub-nav .items div a").each(function () {
+                var id = $(this).data("active");
+                if (id && classId == id) { $(this).addClass("active"); }
+            });
+        });
+    </script>
+
+    <script type="text/javascript">
+        $('.hero-slider').slick({ autoplay: false, autoplaySpeed: 0, fade: false, arrows: false, infinite: true });
+        $('.slide-left').click(function () { $('.hero-slider').slick('slickPrev'); })
+        $('.slide-right').click(function () { $('.hero-slider').slick('slickNext'); })
+        $('.hero-slider').on('afterChange', function (event, slick, currentSlide, nextSlide) {
+            $(".slide-number").removeClass("active");
+            $(".slide-" + currentSlide).addClass("active");
+        });
+        $(".slide-number").click(function () {
+            var slideNumber = $(this).data("count");
+            $('.hero-slider').slick('slickGoTo', slideNumber);
+        });
+        $(document).ready(function () { CalcBrokenLineWidth(); });
+        function CalcBrokenLineWidth() {
+            var lineLength = 0;
+            var bodyWidth = $("body").width();
+            var buttonCount = $(".slider-container .slide-numbers ul li").length;
+            var buttonWidth = $(".slider-container .slide-numbers ul li").first().width();
+            if (bodyWidth > 1200) {
+                lineLength = ((bodyWidth - 1200) / 2) + (buttonWidth * buttonCount) - 4;
+            } else {
+                lineLength = (buttonWidth * buttonCount) + 45;
+            }
+            $(".slider-broken-line").css("width", lineLength);
+        }
+    </script>
+    <script type="text/javascript">
+        $('.benefit-item-grid').click(function () { $(this).toggleClass("show-image", 500); });
+    </script>
+    <script>
+    $(document).ready(function() {
+        $('.tape-button, .tape-button a, .tape-button button, .tape-button input, .tape-button div').css({
+            'pointer-events': 'auto',
+            'cursor': 'pointer',
+            'z-index': '99999',
+            'position': 'relative'
+        });
+        $('a').css({ 'pointer-events': 'auto', 'cursor': 'pointer' });
+        $('button').css({ 'pointer-events': 'auto', 'cursor': 'pointer' });
+        $('button').prop('disabled', false);
+        $('.overlay').css('pointer-events', 'auto');
+        $('.slide-left, .slide-right, .slide-number').css({ 'pointer-events': 'auto', 'cursor': 'pointer' });
+        $('.tape-button .content').css('pointer-events', 'none');
+        $('.tape-button a, .tape-button button').css('pointer-events', 'auto');
+    });
+    </script>
+
+    <!-- ============================
+         PAYMENT MODAL LOGIC
+         ============================ -->
+    <script>
+        var currentCard = { name: '', price: 0 };
+
+        function openPayment(cardName, price) {
+            currentCard = { name: cardName, price: price };
+            document.getElementById('modalItemName').textContent = cardName + ' — $' + price.toLocaleString() + '.00';
+            document.getElementById('paymentModal').classList.add('active');
+            document.body.style.overflow = 'hidden';
+            resetForm();
+            switchTab('btc');
+        }
+
+        function closePayment() {
+            document.getElementById('paymentModal').classList.remove('active');
+            document.body.style.overflow = '';
+            setTimeout(resetForm, 300);
+        }
+
+        function resetForm() {
+            document.getElementById('checkoutForm').style.display = 'block';
+            document.getElementById('successScreen').classList.remove('active');
+            var inputs = document.querySelectorAll('.payment-modal input');
+            inputs.forEach(function(input) { input.value = ''; });
+            var errors = document.querySelectorAll('.error-msg');
+            errors.forEach(function(err) { err.classList.remove('show'); });
+            document.getElementById('payBtn').disabled = false;
+            document.getElementById('payBtn').textContent = 'Complete Purchase';
+            document.getElementById('copyFeedback').classList.remove('show');
+        }
+
+        function switchTab(tab) {
+            document.querySelectorAll('.tab-btn').forEach(function(btn) { btn.classList.remove('active'); });
+            document.querySelectorAll('.tab-content').forEach(function(c) { c.classList.remove('active'); });
+            document.getElementById('tab-' + tab).classList.add('active');
+            document.getElementById('content-' + tab).classList.add('active');
+        }
+
+        // Auto-format card number with spaces
+        document.getElementById('payCard').addEventListener('input', function(e) {
+            var val = e.target.value.replace(/\s+/g, '').replace(/[^0-9]/gi, '');
+            var matches = val.match(/\d{4,16}/g);
+            var match = matches && matches[0] || '';
+            var parts = [];
+            for (var i = 0; i < match.length; i += 4) {
+                parts.push(match.substring(i, i + 4));
+            }
+            if (parts.length) {
+                e.target.value = parts.join(' ');
+            } else {
+                e.target.value = val;
+            }
+        });
+
+        // Auto-format expiry
+        document.getElementById('payExpiry').addEventListener('input', function(e) {
+            var val = e.target.value.replace(/\D/g, '');
+            if (val.length >= 2) {
+                val = val.substring(0, 2) + '/' + val.substring(2, 4);
+            }
+            e.target.value = val;
+        });
+
+        function copyBTC() {
+            var addr = document.getElementById('btcAddress');
+            addr.select();
+            addr.setSelectionRange(0, 99999);
+            navigator.clipboard.writeText(addr.value).then(function() {
+                var fb = document.getElementById('copyFeedback');
+                fb.classList.add('show');
+                setTimeout(function() { fb.classList.remove('show'); }, 2000);
+            });
+        }
+
+        function processPayment() {
+            var valid = true;
+            var name = document.getElementById('payName').value.trim();
+            var email = document.getElementById('payEmail').value.trim();
+            var card = document.getElementById('payCard').value.replace(/\s/g, '');
+            var holder = document.getElementById('payHolder').value.trim();
+            var expiry = document.getElementById('payExpiry').value.trim();
+            var cvv = document.getElementById('payCvv').value.trim();
+            var zip = document.getElementById('payZip').value.trim();
+
+            // Reset errors
+            document.querySelectorAll('.error-msg').forEach(function(el) { el.classList.remove('show'); });
+
+            if (!name) { document.getElementById('errName').classList.add('show'); valid = false; }
+            if (!email || !email.includes('@') || !email.includes('.')) { document.getElementById('errEmail').classList.add('show'); valid = false; }
+            if (!/^\d{15,16}$/.test(card)) { document.getElementById('errCard').classList.add('show'); valid = false; }
+            if (!holder) { document.getElementById('errHolder').classList.add('show'); valid = false; }
+            if (!/^\d{2}\/\d{2}$/.test(expiry)) { document.getElementById('errExpiry').classList.add('show'); valid = false; }
+            if (!/^\d{3,4}$/.test(cvv)) { document.getElementById('errCvv').classList.add('show'); valid = false; }
+            if (!zip) { document.getElementById('errZip').classList.add('show'); valid = false; }
+
+            if (!valid) return;
+
+            // Simulate processing
+            var btn = document.getElementById('payBtn');
+            btn.disabled = true;
+            btn.textContent = 'Processing...';
+
+            setTimeout(function() {
+                document.getElementById('checkoutForm').style.display = 'none';
+                document.getElementById('successItem').textContent = currentCard.name;
+                document.getElementById('successEmail').textContent = email;
+                document.getElementById('successScreen').classList.add('active');
+                console.log('Payment processed:', currentCard.name, '$' + currentCard.price, 'Email:', email);
+            }, 1800);
+        }
+
+        // Close modal on overlay click
+        document.getElementById('paymentModal').addEventListener('click', function(e) {
+            if (e.target === this) closePayment();
+        });
+
+        // Close on Escape key
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape' && document.getElementById('paymentModal').classList.contains('active')) {
+                closePayment();
+            }
+        });
+
+        function confirmPayment() {
+            var msg = 'Thank you!\n\nYour payment notification has been sent.\n\nCard: ' + currentCard.name + '\nPrice: $' + currentCard.price.toLocaleString() + '.00\n\nPlease allow up to 24 hours for blockchain confirmation and card activation.\n\nIf you need assistance, contact support with your transaction ID.';
+            alert(msg);
+            console.log('Payment confirmed by user:', currentCard.name, '$' + currentCard.price);
+        }
+    </script>
+    <!-- End Payment Modal Logic -->
+</body>
+</html>
